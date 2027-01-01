@@ -32,7 +32,7 @@ flowchart LR
 Requires Python 3 and pip.
 
 ```bash
-git clone https://github.com/RohanSirr/GetSecret.git
+git clone https://github.com/RohanSirr/Get-Secret.git
 cd GetSecret
 python -m pip install requests urllib3
 ```
